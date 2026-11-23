@@ -17,4 +17,5 @@
 | P1 | [p1_description](p1_description/) | — | [P1.xml](p1_description/mjcf/P1.xml), [scene_P1.xml](p1_description/mjcf/scene_P1.xml) |
 | Ranger | [ranger_description](ranger_description/) | [ranger.urdf](ranger_description/urdf/ranger.urdf) | [ranger.xml](ranger_description/mjcf/ranger.xml), [scene_ranger.xml](ranger_description/mjcf/scene_ranger.xml) |
 | Rider2 | [rider2_description](rider2_description/) | — | [rider.xml](rider2_description/mjcf/rider.xml), [rider_measured.xml](rider2_description/mjcf/rider_measured.xml), [cad/rider_cad.xml](rider2_description/mjcf/cad/rider_cad.xml), [cad/rider_measured_cad.xml](rider2_description/mjcf/cad/rider_measured_cad.xml) |
+| RIG Arm | [rigarm_description](rigarm_description/) | [rigarm.urdf](rigarm_description/urdf/rigarm.urdf) | [rigarm.xml](rigarm_description/mjcf/rigarm.xml), [scene_rigarm.xml](rigarm_description/mjcf/scene_rigarm.xml) |
 | Tars | [tars_description](tars_description/) | — | [tars.xml](tars_description/mjcf/tars.xml) |
